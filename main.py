@@ -198,7 +198,7 @@ def run_pipeline(target_date: date, no_notify: bool = False) -> int:
 
     print("\n" + report_text)
     if not no_notify:
-        send_telegram_report(report_text)
+        send_notifications(report_text)
 
     return 0
 
