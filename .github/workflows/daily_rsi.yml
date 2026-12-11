@@ -2,8 +2,9 @@ name: Daily S&P 500 Top 100 Wilder RSI(14) Screener
 
 on:
   schedule:
-    # 매주 월~금 오전 9시 KST (UTC 00:00)
-    - cron: "0 0 * * 1-5"
+    # 매주 월~금 오전 8시 43분 KST (일~목 UTC 23:43)
+    # 00:00 UTC 정각은 전 세계 GitHub Actions 트래픽이 몰려 수 시간 지연되므로 비정각 시간대 사용
+    - cron: "43 23 * * 0-4"
   workflow_dispatch:
     inputs:
       target_date:
