@@ -1,6 +1,50 @@
 # S&P 500 시가총액 상위 100 Wilder RSI(14) 일일 스크리너
 
-S&P 500 구성 기업 중 시가총액 상위 100개 기업을 대상으로 매일 미국 정규장(NYSE) 마감 후 **Wilder RSI(14)**를 직접 계산해 과매수(≥ 70)·과매도(≤ 30) 종목을 스크리닝하고, 직전 실제 거래일과 비교·누적 기록하여 한국어 리포트를 생성 및 발송하는 Python + GitHub Actions 자동화 프로젝트입니다.
+S&P 500 구성 기업 중 시가총액 상위 100개 기업을 대상으로 매일 미국 정규장(NYSE) 마감 후 **Wilder RSI(14)**를 직접 계산해 과매수(≥ 70)·과매도(≤ 30) 종목을 스크리닝하고, 직전 실제 거래일과 비교·누적 기록하여 **한국어 리포트를 디스코드(또는 텔레그램)로 자동 발송**하는 Python + GitHub Actions 프로젝트입니다.
+
+---
+
+## 🤖 AI 에이전트용 자동 셋업 가이드 (For AI Agents)
+
+> **사용자가 이 README 링크를 주며 "내 디스코드로 매일 알림 오게 설정해 줘"라고 요청했다면, AI 에이전트는 아래 절차를 순서대로 진행하세요.**
+
+### 1단계: 사용자에게 필요한 정보 2가지 확인
+1. **디스코드 웹훅 URL (`DISCORD_WEBHOOK_URL`)**
+   - 사용자가 아직 없다면 아래 30초 발급 방법을 안내하세요:
+     1. 알림을 받을 디스코드 서버 채널 옆 **톱니바퀴(채널 편집)** 클릭
+     2. **연동 → 웹후크 → 새 웹후크 → 웹후크 URL 복사** (`https://discord.com/api/webhooks/...`)
+2. **자동 실행 방식 선택 (기본 권장: GitHub Actions)**
+   - **GitHub Actions (권장):** PC가 꺼져 있어도 매주 월~금 오전 8:45~9:00(KST) 자동 실행.
+   - **로컬 PC 실행:** Windows 작업 스케줄러 또는 macOS/Linux cron으로 실행.
+
+### 2단계: 리포지토리 복제(Fork) 또는 로컬 테스트
+- **GitHub Actions로 배포할 경우:**
+  - 사용자에게 이 리포지토리를 본인 GitHub 계정으로 **Fork**하도록 안내하거나(`https://github.com/DiskBraKe0/sp500-rsi-screener/fork`), 새 리포지토리에 코드를 푸시합니다.
+  - *(선택)* 기존 누적 기록을 초기화하고 싶다면 `data/history.json`을 `{"schema_version": 1, "records": {}}`로 비우고 `reports/` 안의 기존 `.md` 파일을 삭제한 뒤 커밋합니다.
+- **로컬에서 먼저 디스코드 발송 테스트를 할 경우:**
+  - 프로젝트 루트에 `.env` 파일을 생성하고 아래 한 줄을 저장합니다 (`.env`는 `.gitignore`에 포함되어 있으므로 절대 Git에 커밋하지 마세요):
+    ```env
+    DISCORD_WEBHOOK_URL=사용자의_웹훅_URL
+    ```
+  - 가상환경 생성 후 패키지 설치 및 실행:
+    ```bash
+    python -m venv .venv
+    pip install -r requirements.txt
+    python main.py
+    ```
+
+### 3단계: GitHub Secrets 등록 및 워크플로 테스트
+1. 사용자의 리포지토리에서 **Settings → Secrets and variables → Actions → New repository secret**으로 이동해 아래 Secret을 등록하도록 안내(또는 `gh secret set` 실행):
+   - **Name:** `DISCORD_WEBHOOK_URL`
+   - **Secret:** 사용자의 디스코드 웹훅 URL
+   - *(텔레그램을 원할 경우 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`를 동일하게 등록)*
+2. **Settings → Actions → General → Workflow permissions**가 `Read and write permissions`인지 확인합니다. (`.github/workflows/daily_rsi.yml`에도 `permissions: contents: write`가 선언되어 있습니다.)
+3. **Actions** 탭 → **Daily S&P 500 Top 100 Wilder RSI(14) Screener** → **Run workflow**를 수동 실행해 초록색 체크(✅)와 디스코드 메시지 도착을 확인합니다.
+
+### AI 에이전트 주의사항
+- **보안:** `.env` 파일이나 웹훅 URL은 절대 코드나 커밋 히스토리에 포함하지 마세요.
+- **스케줄:** `.github/workflows/daily_rsi.yml`의 cron은 GitHub Actions의 `00:00 UTC` 정각 혼잡을 피하기 위해 `43 23 * * 0-4` (매주 월~금 오전 8시 43분 KST)로 설정되어 있습니다.
+- **권한 문제 시:** 로컬에서 `git push` 시 `Repository not found`가 발생하면 기존 캐시된 다른 GitHub 계정 때문일 수 있으므로 `git remote set-url origin https://<사용자아이디>@github.com/<사용자아이디>/<리포명>.git`으로 변경해 로그인 창을 유도하세요.
 
 ---
 
@@ -34,7 +78,7 @@ S&P 500 구성 기업 중 시가총액 상위 100개 기업을 대상으로 매�
 sp500-rsi-screener/
 ├── .github/
 │   └── workflows/
-│       └── daily_rsi.yml       # 월~금 오전 9시 KST 자동 실행 + 수동 실행 워크플로
+│       └── daily_rsi.yml       # 월~금 오전 8시 43분 KST 자동 실행 + 수동 실행 워크플로
 ├── data/
 │   └── history.json            # 일별 스크리닝 결과 누적 저장소 (자동 커밋)
 ├── reports/
@@ -48,7 +92,7 @@ sp500-rsi-screener/
 │   ├── rsi.py                  # Wilder RSI(14) 직접 계산
 │   ├── history.py              # history.json 관리 및 직전 거래일 비교
 │   ├── report.py               # 한국어 마크다운 리포트 생성
-│   └── notifier.py             # 텔레그램 봇 알림 발송
+│   └── notifier.py             # 디스코드/텔레그램 알림 발송
 ├── main.py                     # CLI 진입점 및 전체 파이프라인 실행
 ├── requirements.txt
 ├── .gitignore
@@ -72,19 +116,3 @@ python main.py
 python main.py --date 2026-12-03
 python main.py --date 2026-11-26   # 추수감사절 휴장일 리포트 테스트
 ```
-
----
-
-## GitHub Actions 배포 및 Secrets 설정 방법
-
-1. 이 프로젝트를 GitHub 리포지토리에 푸시합니다.
-2. GitHub 리포지토리 페이지에서 **Settings → Secrets and variables → Actions → New repository secret**으로 이동하여 사용할 알림 채널의 Secrets를 등록합니다.
-   - **Discord (권장):**
-     - `DISCORD_WEBHOOK_URL`: 디스코드 채널 설정 → 연동 → 웹후크 → **웹후크 URL 복사**로 발급받은 URL
-   - **Telegram (선택):**
-     - `TELEGRAM_BOT_TOKEN`: [@BotFather](https://t.me/BotFather)에서 발급받은 텔레그램 봇 토큰
-     - `TELEGRAM_CHAT_ID`: 리포트를 수신할 개인 채팅 ID 또는 채널/그룹 ID
-   > Secrets를 비워 두면 알림 발송만 건너뛰고 리포트 파일 저장 및 자동 커밋은 정상 동작합니다.
-3. **Settings → Actions → General → Workflow permissions**에서 `Read and write permissions`가 허용되어 있는지 확인합니다. (워크플로 파일 내 `permissions: contents: write`도 포함되어 있습니다.)
-4. **Actions** 탭에서 `Daily S&P 500 Top 100 Wilder RSI(14) Screener` 워크플로를 선택하고 **Run workflow**로 수동 테스트를 실행할 수 있습니다.
-5. 이후 매주 **월~금요일 오전 9시(KST, UTC 00:00)**에 자동으로 실행되어 `data/history.json`과 `reports/YYYY-MM-DD.md`를 리포지토리에 커밋·푸시합니다.
