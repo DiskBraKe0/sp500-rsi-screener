@@ -14,7 +14,7 @@ S&P 500 구성 기업 중 시가총액 상위 100개 기업을 대상으로 매�
      1. 알림을 받을 디스코드 서버 채널 옆 **톱니바퀴(채널 편집)** 클릭
      2. **연동 → 웹후크 → 새 웹후크 → 웹후크 URL 복사** (`https://discord.com/api/webhooks/...`)
 2. **자동 실행 방식 선택 (기본 권장: GitHub Actions)**
-   - **GitHub Actions (권장):** PC가 꺼져 있어도 매주 월~금 오전 8:45~9:00(KST) 자동 실행.
+   - **GitHub Actions (권장):** PC가 꺼져 있어도 매주 화~토 오전 7시 7분(KST) 자동 실행.
    - **로컬 PC 실행:** Windows 작업 스케줄러 또는 macOS/Linux cron으로 실행.
 
 ### 2단계: 리포지토리 복제(Fork) 또는 로컬 테스트
@@ -43,7 +43,7 @@ S&P 500 구성 기업 중 시가총액 상위 100개 기업을 대상으로 매�
 
 ### AI 에이전트 주의사항
 - **보안:** `.env` 파일이나 웹훅 URL은 절대 코드나 커밋 히스토리에 포함하지 마세요.
-- **스케줄:** `.github/workflows/daily_rsi.yml`의 cron은 GitHub Actions의 `00:00 UTC` 정각 혼잡을 피하기 위해 `43 23 * * 0-4` (매주 월~금 오전 8시 43분 KST)로 설정되어 있습니다.
+- **스케줄:** `.github/workflows/daily_rsi.yml`의 cron은 서머타임 유무와 무관하게 미장 마감 후 가장 빠르게 실행되고 `00:00 UTC` 혼잡을 피할 수 있도록 `7 22 * * 1-5` (매주 화~토 오전 7시 7분 KST)로 설정되어 있습니다.
 - **권한 문제 시:** 로컬에서 `git push` 시 `Repository not found`가 발생하면 기존 캐시된 다른 GitHub 계정 때문일 수 있으므로 `git remote set-url origin https://<사용자아이디>@github.com/<사용자아이디>/<리포명>.git`으로 변경해 로그인 창을 유도하세요.
 
 ---
@@ -78,7 +78,7 @@ S&P 500 구성 기업 중 시가총액 상위 100개 기업을 대상으로 매�
 sp500-rsi-screener/
 ├── .github/
 │   └── workflows/
-│       └── daily_rsi.yml       # 월~금 오전 8시 43분 KST 자동 실행 + 수동 실행 워크플로
+│       └── daily_rsi.yml       # 화~토 오전 7시 7분 KST 자동 실행 + 수동 실행 워크플로
 ├── data/
 │   └── history.json            # 일별 스크리닝 결과 누적 저장소 (자동 커밋)
 ├── reports/
