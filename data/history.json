@@ -5124,6 +5124,620 @@
       "overbought": [],
       "oversold": [],
       "universe_snapshot": {}
+    },
+    "2026-12-16": {
+      "trade_date": "2026-12-16",
+      "is_holiday": false,
+      "generated_at_kst": "2026-12-17T11:13:12+09:00",
+      "constituent_source": "Wikipedia",
+      "total_sp500_companies": 500,
+      "verified_count": 0,
+      "unverified_count": 100,
+      "unverified_tickers": [
+        {
+          "rank": 1,
+          "ticker": "AAPL",
+          "company_name": "Apple Inc.",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 2,
+          "ticker": "GOOGL",
+          "company_name": "Alphabet Inc.",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 3,
+          "ticker": "MSFT",
+          "company_name": "Microsoft",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 4,
+          "ticker": "NVDA",
+          "company_name": "Nvidia",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 5,
+          "ticker": "AMZN",
+          "company_name": "Amazon",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 6,
+          "ticker": "META",
+          "company_name": "Meta Platforms",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 7,
+          "ticker": "AVGO",
+          "company_name": "Broadcom",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 8,
+          "ticker": "TSLA",
+          "company_name": "Tesla, Inc.",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 9,
+          "ticker": "BRK-B",
+          "company_name": "Berkshire Hathaway",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 10,
+          "ticker": "LLY",
+          "company_name": "Lilly (Eli)",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 11,
+          "ticker": "WMT",
+          "company_name": "Walmart",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 12,
+          "ticker": "MU",
+          "company_name": "Micron Technology",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 13,
+          "ticker": "V",
+          "company_name": "Visa Inc.",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 14,
+          "ticker": "JPM",
+          "company_name": "JPMorgan Chase",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 15,
+          "ticker": "AMD",
+          "company_name": "Advanced Micro Devices",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 16,
+          "ticker": "JNJ",
+          "company_name": "Johnson & Johnson",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 17,
+          "ticker": "XOM",
+          "company_name": "ExxonMobil",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 18,
+          "ticker": "MA",
+          "company_name": "Mastercard",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 19,
+          "ticker": "ABBV",
+          "company_name": "AbbVie",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 20,
+          "ticker": "CSCO",
+          "company_name": "Cisco",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 21,
+          "ticker": "COST",
+          "company_name": "Costco",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 22,
+          "ticker": "PLTR",
+          "company_name": "Palantir Technologies",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 23,
+          "ticker": "KO",
+          "company_name": "Coca-Cola Company (The)",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 24,
+          "ticker": "PG",
+          "company_name": "Procter & Gamble",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 25,
+          "ticker": "CVX",
+          "company_name": "Chevron Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 26,
+          "ticker": "PANW",
+          "company_name": "Palo Alto Networks",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 27,
+          "ticker": "ORCL",
+          "company_name": "Oracle Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 28,
+          "ticker": "MRK",
+          "company_name": "Merck & Co.",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 29,
+          "ticker": "GE",
+          "company_name": "GE Aerospace",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 30,
+          "ticker": "HD",
+          "company_name": "Home Depot (The)",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 31,
+          "ticker": "BAC",
+          "company_name": "Bank of America",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 32,
+          "ticker": "UNH",
+          "company_name": "UnitedHealth Group",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 33,
+          "ticker": "INTC",
+          "company_name": "Intel",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 34,
+          "ticker": "PM",
+          "company_name": "Philip Morris International",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 35,
+          "ticker": "RTX",
+          "company_name": "RTX Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 36,
+          "ticker": "TMO",
+          "company_name": "Thermo Fisher Scientific",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 37,
+          "ticker": "ANET",
+          "company_name": "Arista Networks",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 38,
+          "ticker": "IBM",
+          "company_name": "IBM",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 39,
+          "ticker": "AMGN",
+          "company_name": "Amgen",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 40,
+          "ticker": "MS",
+          "company_name": "Morgan Stanley",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 41,
+          "ticker": "TXN",
+          "company_name": "Texas Instruments",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 42,
+          "ticker": "CAT",
+          "company_name": "Caterpillar Inc.",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 43,
+          "ticker": "NFLX",
+          "company_name": "Netflix",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 44,
+          "ticker": "CRWD",
+          "company_name": "CrowdStrike",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 45,
+          "ticker": "AMAT",
+          "company_name": "Applied Materials",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 46,
+          "ticker": "LRCX",
+          "company_name": "Lam Research",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 47,
+          "ticker": "GS",
+          "company_name": "Goldman Sachs",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 48,
+          "ticker": "LIN",
+          "company_name": "Linde plc",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 49,
+          "ticker": "WFC",
+          "company_name": "Wells Fargo",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 50,
+          "ticker": "DIS",
+          "company_name": "Walt Disney Company (The)",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 51,
+          "ticker": "GEV",
+          "company_name": "GE Vernova",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 52,
+          "ticker": "DELL",
+          "company_name": "Dell Technologies",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 53,
+          "ticker": "VZ",
+          "company_name": "Verizon",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 54,
+          "ticker": "MCD",
+          "company_name": "McDonald's",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 55,
+          "ticker": "AXP",
+          "company_name": "American Express",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 56,
+          "ticker": "GILD",
+          "company_name": "Gilead Sciences",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 57,
+          "ticker": "WELL",
+          "company_name": "Welltower",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 58,
+          "ticker": "PEP",
+          "company_name": "PepsiCo",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 59,
+          "ticker": "KLAC",
+          "company_name": "KLA Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 60,
+          "ticker": "APH",
+          "company_name": "Amphenol",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 61,
+          "ticker": "ABT",
+          "company_name": "Abbott Laboratories",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 62,
+          "ticker": "C",
+          "company_name": "Citigroup",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 63,
+          "ticker": "QCOM",
+          "company_name": "Qualcomm",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 64,
+          "ticker": "NEE",
+          "company_name": "NextEra Energy",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 65,
+          "ticker": "BLK",
+          "company_name": "BlackRock",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 66,
+          "ticker": "UNP",
+          "company_name": "Union Pacific Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 67,
+          "ticker": "ADI",
+          "company_name": "Analog Devices",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 68,
+          "ticker": "TMUS",
+          "company_name": "T-Mobile US",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 69,
+          "ticker": "DE",
+          "company_name": "Deere & Company",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 70,
+          "ticker": "DHR",
+          "company_name": "Danaher Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 71,
+          "ticker": "SCHW",
+          "company_name": "Charles Schwab Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 72,
+          "ticker": "TJX",
+          "company_name": "TJX Companies",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 73,
+          "ticker": "T",
+          "company_name": "AT&T",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 74,
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 75,
+          "ticker": "COP",
+          "company_name": "ConocoPhillips",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 76,
+          "ticker": "PFE",
+          "company_name": "Pfizer",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 77,
+          "ticker": "MRVL",
+          "company_name": "Marvell Technology",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 78,
+          "ticker": "ISRG",
+          "company_name": "Intuitive Surgical",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 79,
+          "ticker": "BX",
+          "company_name": "Blackstone Inc.",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 80,
+          "ticker": "LMT",
+          "company_name": "Lockheed Martin",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 81,
+          "ticker": "CB",
+          "company_name": "Chubb Limited",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 82,
+          "ticker": "VRTX",
+          "company_name": "Vertex Pharmaceuticals",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 83,
+          "ticker": "ACN",
+          "company_name": "Accenture",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 84,
+          "ticker": "STX",
+          "company_name": "Seagate Technology",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 85,
+          "ticker": "WDC",
+          "company_name": "Western Digital",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 86,
+          "ticker": "SPGI",
+          "company_name": "S&P Global",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 87,
+          "ticker": "IBKR",
+          "company_name": "Interactive Brokers",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 88,
+          "ticker": "PGR",
+          "company_name": "Progressive Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 89,
+          "ticker": "FTNT",
+          "company_name": "Fortinet",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 90,
+          "ticker": "CRM",
+          "company_name": "Salesforce",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 91,
+          "ticker": "MO",
+          "company_name": "Altria",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 92,
+          "ticker": "ETN",
+          "company_name": "Eaton Corporation",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 93,
+          "ticker": "PLD",
+          "company_name": "Prologis",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 94,
+          "ticker": "LOW",
+          "company_name": "Lowe's",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 95,
+          "ticker": "ADP",
+          "company_name": "Automatic Data Processing",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 96,
+          "ticker": "MCK",
+          "company_name": "McKesson",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 97,
+          "ticker": "BA",
+          "company_name": "Boeing",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 98,
+          "ticker": "UBER",
+          "company_name": "Uber",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 99,
+          "ticker": "MDT",
+          "company_name": "Medtronic",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        },
+        {
+          "rank": 100,
+          "ticker": "PH",
+          "company_name": "Parker Hannifin",
+          "reason": "기준 거래일(2026-12-16) 종가 누락 (최신일: 2026-12-15)"
+        }
+      ],
+      "overbought": [],
+      "oversold": [],
+      "universe_snapshot": {}
     }
   }
 }
