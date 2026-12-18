@@ -251,18 +251,29 @@ def _clean_and_validate_close_series(
 
 
 def _fetch_individual_close_series(
-    ticker: str, start_date: date, end_date_exclusive: date, target_date: date
+    ticker: str,
+    start_date: date,
+    end_date_exclusive: date,
+    target_date: date,
+    use_period: bool = False,
 ) -> tuple[pd.Series | None, str | None]:
     """Re-verify a single ticker's daily Close history directly via yf.Ticker.history."""
     last_reason = "개별 재조회 실패"
     for attempt in range(1, MAX_RETRIES + 1):
         try:
-            hist = yf.Ticker(ticker).history(
-                start=start_date.isoformat(),
-                end=end_date_exclusive.isoformat(),
-                interval="1d",
-                auto_adjust=False,
-            )
+            if use_period:
+                hist = yf.Ticker(ticker).history(
+                    period="6mo",
+                    interval="1d",
+                    auto_adjust=False,
+                )
+            else:
+                hist = yf.Ticker(ticker).history(
+                    start=start_date.isoformat(),
+                    end=end_date_exclusive.isoformat(),
+                    interval="1d",
+                    auto_adjust=False,
+                )
             if hist is not None and not hist.empty and "Close" in hist.columns:
                 series, err = _clean_and_validate_close_series(hist["Close"], target_date)
                 if series is not None:
@@ -312,25 +323,40 @@ def build_top100_screening_dataset(
 
     start_date = target_date - timedelta(days=OHLCV_LOOKBACK_DAYS)
     end_date_exclusive = target_date + timedelta(days=2)
+    # Use period="6mo" for recent trading days so Yahoo Finance returns the latest regular close
+    # immediately after 16:00 ET (start/end queries can lag until after midnight ET).
+    use_period = (date.today() - target_date).days <= 5
 
     logger.info(
-        "Downloading daily OHLCV for %d tickers (%s ~ %s)...",
+        "Downloading daily OHLCV for %d tickers (%s ~ %s, mode=%s)...",
         len(all_download_tickers),
         start_date.isoformat(),
         target_date.isoformat(),
+        "period=6mo" if use_period else "start/end",
     )
     batch_df: pd.DataFrame | None = None
     try:
-        batch_df = yf.download(
-            tickers=all_download_tickers,
-            start=start_date.isoformat(),
-            end=end_date_exclusive.isoformat(),
-            interval="1d",
-            auto_adjust=False,
-            group_by="ticker",
-            progress=False,
-            threads=True,
-        )
+        if use_period:
+            batch_df = yf.download(
+                tickers=all_download_tickers,
+                period="6mo",
+                interval="1d",
+                auto_adjust=False,
+                group_by="ticker",
+                progress=False,
+                threads=True,
+            )
+        else:
+            batch_df = yf.download(
+                tickers=all_download_tickers,
+                start=start_date.isoformat(),
+                end=end_date_exclusive.isoformat(),
+                interval="1d",
+                auto_adjust=False,
+                group_by="ticker",
+                progress=False,
+                threads=True,
+            )
     except Exception as exc:
         logger.warning("Batch OHLCV download failed (%s). Will re-verify individually.", exc)
 
@@ -348,7 +374,7 @@ def build_top100_screening_dataset(
         if close_series is None:
             logger.info("Re-verifying %s individually (batch issue: %s)...", ticker, err)
             close_series, err = _fetch_individual_close_series(
-                ticker, start_date, end_date_exclusive, target_date
+                ticker, start_date, end_date_exclusive, target_date, use_period=use_period
             )
 
         if close_series is None:
@@ -399,7 +425,7 @@ def build_top100_screening_dataset(
         close_series, _ = _clean_and_validate_close_series(raw_series, target_date)
         if close_series is None:
             close_series, _ = _fetch_individual_close_series(
-                ticker, start_date, end_date_exclusive, target_date
+                ticker, start_date, end_date_exclusive, target_date, use_period=use_period
             )
         if close_series is not None:
             metrics = _compute_metrics_from_close(close_series)
