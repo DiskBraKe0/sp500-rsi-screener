@@ -6356,616 +6356,866 @@
     "2026-12-18": {
       "trade_date": "2026-12-18",
       "is_holiday": false,
-      "generated_at_kst": "2026-12-19T10:10:12+09:00",
+      "generated_at_kst": "2026-12-19T19:41:30+09:00",
       "constituent_source": "Wikipedia",
       "total_sp500_companies": 500,
-      "verified_count": 0,
-      "unverified_count": 100,
-      "unverified_tickers": [
-        {
-          "rank": 1,
-          "ticker": "AAPL",
-          "company_name": "Apple Inc.",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 2,
-          "ticker": "GOOGL",
-          "company_name": "Alphabet Inc.",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 3,
-          "ticker": "NVDA",
-          "company_name": "Nvidia",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 4,
-          "ticker": "MSFT",
-          "company_name": "Microsoft",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 5,
-          "ticker": "AMZN",
-          "company_name": "Amazon",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 6,
-          "ticker": "AVGO",
-          "company_name": "Broadcom",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 7,
-          "ticker": "META",
-          "company_name": "Meta Platforms",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 8,
-          "ticker": "TSLA",
-          "company_name": "Tesla, Inc.",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 9,
-          "ticker": "BRK-B",
-          "company_name": "Berkshire Hathaway",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 10,
-          "ticker": "LLY",
-          "company_name": "Lilly (Eli)",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 11,
-          "ticker": "WMT",
-          "company_name": "Walmart",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 12,
-          "ticker": "MU",
-          "company_name": "Micron Technology",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 13,
-          "ticker": "AMD",
-          "company_name": "Advanced Micro Devices",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 14,
-          "ticker": "JPM",
-          "company_name": "JPMorgan Chase",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 15,
-          "ticker": "V",
-          "company_name": "Visa Inc.",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 16,
-          "ticker": "XOM",
-          "company_name": "ExxonMobil",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 17,
-          "ticker": "JNJ",
-          "company_name": "Johnson & Johnson",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 18,
-          "ticker": "MA",
-          "company_name": "Mastercard",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
+      "verified_count": 100,
+      "unverified_count": 0,
+      "unverified_tickers": [],
+      "overbought": [
         {
           "rank": 19,
           "ticker": "CSCO",
           "company_name": "Cisco",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 20,
-          "ticker": "ABBV",
-          "company_name": "AbbVie",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 21,
-          "ticker": "PLTR",
-          "company_name": "Palantir Technologies",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 22,
-          "ticker": "COST",
-          "company_name": "Costco",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 23,
-          "ticker": "PG",
-          "company_name": "Procter & Gamble",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 24,
-          "ticker": "KO",
-          "company_name": "Coca-Cola Company (The)",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 25,
-          "ticker": "PANW",
-          "company_name": "Palo Alto Networks",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 26,
-          "ticker": "CVX",
-          "company_name": "Chevron Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 27,
-          "ticker": "ORCL",
-          "company_name": "Oracle Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 28,
-          "ticker": "GE",
-          "company_name": "GE Aerospace",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 29,
-          "ticker": "MRK",
-          "company_name": "Merck & Co.",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 30,
-          "ticker": "HD",
-          "company_name": "Home Depot (The)",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 31,
-          "ticker": "BAC",
-          "company_name": "Bank of America",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 32,
-          "ticker": "INTC",
-          "company_name": "Intel",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 33,
-          "ticker": "UNH",
-          "company_name": "UnitedHealth Group",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 34,
-          "ticker": "ANET",
-          "company_name": "Arista Networks",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 35,
-          "ticker": "PM",
-          "company_name": "Philip Morris International",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 36,
-          "ticker": "TXN",
-          "company_name": "Texas Instruments",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 37,
-          "ticker": "RTX",
-          "company_name": "RTX Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 38,
-          "ticker": "TMO",
-          "company_name": "Thermo Fisher Scientific",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 39,
-          "ticker": "CRWD",
-          "company_name": "CrowdStrike",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 40,
-          "ticker": "MS",
-          "company_name": "Morgan Stanley",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 41,
-          "ticker": "IBM",
-          "company_name": "IBM",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 42,
-          "ticker": "CAT",
-          "company_name": "Caterpillar Inc.",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 43,
-          "ticker": "AMAT",
-          "company_name": "Applied Materials",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 44,
-          "ticker": "AMGN",
-          "company_name": "Amgen",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 45,
-          "ticker": "NFLX",
-          "company_name": "Netflix",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 46,
-          "ticker": "LRCX",
-          "company_name": "Lam Research",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 47,
-          "ticker": "GS",
-          "company_name": "Goldman Sachs",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 48,
-          "ticker": "WFC",
-          "company_name": "Wells Fargo",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 49,
-          "ticker": "LIN",
-          "company_name": "Linde plc",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 50,
-          "ticker": "DELL",
-          "company_name": "Dell Technologies",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 51,
-          "ticker": "DIS",
-          "company_name": "Walt Disney Company (The)",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 52,
-          "ticker": "GEV",
-          "company_name": "GE Vernova",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 53,
-          "ticker": "VZ",
-          "company_name": "Verizon",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 54,
-          "ticker": "AXP",
-          "company_name": "American Express",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 55,
-          "ticker": "MCD",
-          "company_name": "McDonald's",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 56,
-          "ticker": "KLAC",
-          "company_name": "KLA Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 57,
-          "ticker": "GILD",
-          "company_name": "Gilead Sciences",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 58,
-          "ticker": "APH",
-          "company_name": "Amphenol",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 59,
-          "ticker": "PEP",
-          "company_name": "PepsiCo",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 60,
-          "ticker": "WELL",
-          "company_name": "Welltower",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 61,
-          "ticker": "C",
-          "company_name": "Citigroup",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 62,
-          "ticker": "ABT",
-          "company_name": "Abbott Laboratories",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 63,
-          "ticker": "QCOM",
-          "company_name": "Qualcomm",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 64,
-          "ticker": "ADI",
-          "company_name": "Analog Devices",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 65,
-          "ticker": "TMUS",
-          "company_name": "T-Mobile US",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 66,
-          "ticker": "NEE",
-          "company_name": "NextEra Energy",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 67,
-          "ticker": "BLK",
-          "company_name": "BlackRock",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 68,
-          "ticker": "DE",
-          "company_name": "Deere & Company",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 69,
-          "ticker": "UNP",
-          "company_name": "Union Pacific Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 70,
-          "ticker": "DHR",
-          "company_name": "Danaher Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
+          "sector": "Information Technology",
+          "all_tickers": [
+            "CSCO"
+          ],
+          "is_multi_class": false,
+          "market_cap": 516342448128.0,
+          "close": 130.97,
+          "prev_close": 125.22,
+          "change_pct": 4.59,
+          "rsi": 76.06,
+          "trading_days_used": 127
         },
         {
           "rank": 71,
           "ticker": "APP",
           "company_name": "AppLovin",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 72,
-          "ticker": "SCHW",
-          "company_name": "Charles Schwab Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 73,
-          "ticker": "T",
-          "company_name": "AT&T",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 74,
-          "ticker": "MRVL",
-          "company_name": "Marvell Technology",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 75,
-          "ticker": "COP",
-          "company_name": "ConocoPhillips",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 76,
-          "ticker": "TJX",
-          "company_name": "TJX Companies",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 77,
-          "ticker": "PFE",
-          "company_name": "Pfizer",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 78,
-          "ticker": "ISRG",
-          "company_name": "Intuitive Surgical",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 79,
-          "ticker": "STX",
-          "company_name": "Seagate Technology",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 80,
-          "ticker": "BX",
-          "company_name": "Blackstone Inc.",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 81,
-          "ticker": "FTNT",
-          "company_name": "Fortinet",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 82,
-          "ticker": "LMT",
-          "company_name": "Lockheed Martin",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 83,
-          "ticker": "IBKR",
-          "company_name": "Interactive Brokers",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 84,
-          "ticker": "WDC",
-          "company_name": "Western Digital",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 85,
-          "ticker": "CB",
-          "company_name": "Chubb Limited",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 86,
-          "ticker": "SPGI",
-          "company_name": "S&P Global",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 87,
-          "ticker": "VRTX",
-          "company_name": "Vertex Pharmaceuticals",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 88,
-          "ticker": "ACN",
-          "company_name": "Accenture",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 89,
-          "ticker": "PGR",
-          "company_name": "Progressive Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 90,
-          "ticker": "ETN",
-          "company_name": "Eaton Corporation",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 91,
-          "ticker": "MO",
-          "company_name": "Altria",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
+          "sector": "Communication Services",
+          "all_tickers": [
+            "APP"
+          ],
+          "is_multi_class": false,
+          "market_cap": 162914369536.0,
+          "close": 491.71,
+          "prev_close": 450.08,
+          "change_pct": 9.25,
+          "rsi": 72.25,
+          "trading_days_used": 127
+        }
+      ],
+      "oversold": [
         {
           "rank": 92,
           "ticker": "CRM",
           "company_name": "Salesforce",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 93,
-          "ticker": "PLD",
-          "company_name": "Prologis",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 94,
-          "ticker": "BA",
-          "company_name": "Boeing",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 95,
-          "ticker": "ADP",
-          "company_name": "Automatic Data Processing",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 96,
-          "ticker": "LOW",
-          "company_name": "Lowe's",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 97,
-          "ticker": "MCK",
-          "company_name": "McKesson",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 98,
-          "ticker": "UBER",
-          "company_name": "Uber",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 99,
-          "ticker": "SBUX",
-          "company_name": "Starbucks",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
-        },
-        {
-          "rank": 100,
-          "ticker": "PH",
-          "company_name": "Parker Hannifin",
-          "reason": "기준 거래일(2026-12-18) 종가 누락 (최신일: 2026-12-17)"
+          "sector": "Information Technology",
+          "all_tickers": [
+            "CRM"
+          ],
+          "is_multi_class": false,
+          "market_cap": 125497360384.0,
+          "close": 157.66,
+          "prev_close": 159.24,
+          "change_pct": -0.99,
+          "rsi": 23.85,
+          "trading_days_used": 127
         }
       ],
-      "overbought": [],
-      "oversold": [],
-      "universe_snapshot": {}
+      "universe_snapshot": {
+        "AAPL": {
+          "rank": 1,
+          "company_name": "Apple Inc.",
+          "close": 337.76,
+          "rsi": 45.36,
+          "change_pct": 2.75,
+          "market_cap": 4908390023168.0
+        },
+        "GOOGL": {
+          "rank": 2,
+          "company_name": "Alphabet Inc.",
+          "close": 282.49,
+          "rsi": 49.41,
+          "change_pct": 0.92,
+          "market_cap": 3472931946496.0
+        },
+        "NVDA": {
+          "rank": 3,
+          "company_name": "Nvidia",
+          "close": 141.22,
+          "rsi": 46.08,
+          "change_pct": 2.5,
+          "market_cap": 3389279961088.0
+        },
+        "MSFT": {
+          "rank": 4,
+          "company_name": "Microsoft",
+          "close": 452.15,
+          "rsi": 43.16,
+          "change_pct": 2.95,
+          "market_cap": 3357753737216.0
+        },
+        "AMZN": {
+          "rank": 5,
+          "company_name": "Amazon",
+          "close": 264.38,
+          "rsi": 57.08,
+          "change_pct": 1.91,
+          "market_cap": 2858777575424.0
+        },
+        "AVGO": {
+          "rank": 6,
+          "company_name": "Broadcom",
+          "close": 391.05,
+          "rsi": 67.48,
+          "change_pct": 0.51,
+          "market_cap": 1870773878784.0
+        },
+        "META": {
+          "rank": 7,
+          "company_name": "Meta Platforms",
+          "close": 712.46,
+          "rsi": 64.85,
+          "change_pct": 1.23,
+          "market_cap": 1821219618816.0
+        },
+        "TSLA": {
+          "rank": 8,
+          "company_name": "Tesla, Inc.",
+          "close": 393.33,
+          "rsi": 55.33,
+          "change_pct": 4.6,
+          "market_cap": 1554738315264.0
+        },
+        "BRK-B": {
+          "rank": 9,
+          "company_name": "Berkshire Hathaway",
+          "close": 576.17,
+          "rsi": 56.82,
+          "change_pct": 1.69,
+          "market_cap": 1224084291584.0
+        },
+        "LLY": {
+          "rank": 10,
+          "company_name": "Lilly (Eli)",
+          "close": 1315.0,
+          "rsi": 38.0,
+          "change_pct": -0.75,
+          "market_cap": 1171329646592.0
+        },
+        "WMT": {
+          "rank": 11,
+          "company_name": "Walmart",
+          "close": 121.78,
+          "rsi": 42.44,
+          "change_pct": 1.38,
+          "market_cap": 964311252992.0
+        },
+        "MU": {
+          "rank": 12,
+          "company_name": "Micron Technology",
+          "close": 806.37,
+          "rsi": 54.69,
+          "change_pct": -6.22,
+          "market_cap": 915176947712.0
+        },
+        "AMD": {
+          "rank": 13,
+          "company_name": "Advanced Micro Devices",
+          "close": 512.84,
+          "rsi": 57.64,
+          "change_pct": 1.12,
+          "market_cap": 848783867904.0
+        },
+        "JPM": {
+          "rank": 14,
+          "company_name": "JPMorgan Chase",
+          "close": 304.23,
+          "rsi": 40.76,
+          "change_pct": 1.11,
+          "market_cap": 807916142592.0
+        },
+        "V": {
+          "rank": 15,
+          "company_name": "Visa Inc.",
+          "close": 428.21,
+          "rsi": 54.33,
+          "change_pct": 1.08,
+          "market_cap": 798311514112.0
+        },
+        "XOM": {
+          "rank": 16,
+          "company_name": "ExxonMobil",
+          "close": 154.31,
+          "rsi": 41.91,
+          "change_pct": 2.78,
+          "market_cap": 629464825856.0
+        },
+        "JNJ": {
+          "rank": 17,
+          "company_name": "Johnson & Johnson",
+          "close": 254.11,
+          "rsi": 35.81,
+          "change_pct": 0.47,
+          "market_cap": 611721609216.0
+        },
+        "MA": {
+          "rank": 18,
+          "company_name": "Mastercard",
+          "close": 654.8,
+          "rsi": 51.33,
+          "change_pct": 1.4,
+          "market_cap": 570446118912.0
+        },
+        "CSCO": {
+          "rank": 19,
+          "company_name": "Cisco",
+          "close": 130.97,
+          "rsi": 76.06,
+          "change_pct": 4.59,
+          "market_cap": 516342448128.0
+        },
+        "ABBV": {
+          "rank": 20,
+          "company_name": "AbbVie",
+          "close": 285.17,
+          "rsi": 46.41,
+          "change_pct": 0.1,
+          "market_cap": 504071159808.0
+        },
+        "PLTR": {
+          "rank": 21,
+          "company_name": "Palantir Technologies",
+          "close": 204.26,
+          "rsi": 67.6,
+          "change_pct": 4.86,
+          "market_cap": 492163956736.0
+        },
+        "COST": {
+          "rank": 22,
+          "company_name": "Costco",
+          "close": 1041.02,
+          "rsi": 44.72,
+          "change_pct": 2.09,
+          "market_cap": 461976829952.0
+        },
+        "PG": {
+          "rank": 23,
+          "company_name": "Procter & Gamble",
+          "close": 174.28,
+          "rsi": 58.89,
+          "change_pct": 1.38,
+          "market_cap": 403943227392.0
+        },
+        "KO": {
+          "rank": 24,
+          "company_name": "Coca-Cola Company (The)",
+          "close": 93.38,
+          "rsi": 42.47,
+          "change_pct": 0.64,
+          "market_cap": 401711628288.0
+        },
+        "PANW": {
+          "rank": 25,
+          "company_name": "Palo Alto Networks",
+          "close": 487.45,
+          "rsi": 69.96,
+          "change_pct": 4.61,
+          "market_cap": 400196468736.0
+        },
+        "CVX": {
+          "rank": 26,
+          "company_name": "Chevron Corporation",
+          "close": 200.57,
+          "rsi": 41.0,
+          "change_pct": 1.95,
+          "market_cap": 391362969600.0
+        },
+        "ORCL": {
+          "rank": 27,
+          "company_name": "Oracle Corporation",
+          "close": 120.46,
+          "rsi": 59.31,
+          "change_pct": 0.37,
+          "market_cap": 378177781760.0
+        },
+        "GE": {
+          "rank": 28,
+          "company_name": "GE Aerospace",
+          "close": 339.44,
+          "rsi": 54.97,
+          "change_pct": 2.29,
+          "market_cap": 350760992768.0
+        },
+        "MRK": {
+          "rank": 29,
+          "company_name": "Merck & Co.",
+          "close": 136.02,
+          "rsi": 40.91,
+          "change_pct": -1.36,
+          "market_cap": 335322742784.0
+        },
+        "HD": {
+          "rank": 30,
+          "company_name": "Home Depot (The)",
+          "close": 332.2,
+          "rsi": 40.75,
+          "change_pct": 0.63,
+          "market_cap": 331486527488.0
+        },
+        "BAC": {
+          "rank": 31,
+          "company_name": "Bank of America",
+          "close": 46.56,
+          "rsi": 43.92,
+          "change_pct": 0.98,
+          "market_cap": 321273757696.0
+        },
+        "INTC": {
+          "rank": 32,
+          "company_name": "Intel",
+          "close": 58.8,
+          "rsi": 48.67,
+          "change_pct": 0.36,
+          "market_cap": 312521981952.0
+        },
+        "UNH": {
+          "rank": 33,
+          "company_name": "UnitedHealth Group",
+          "close": 347.28,
+          "rsi": 42.14,
+          "change_pct": -0.54,
+          "market_cap": 311170727936.0
+        },
+        "ANET": {
+          "rank": 34,
+          "company_name": "Arista Networks",
+          "close": 226.2,
+          "rsi": 68.21,
+          "change_pct": 2.97,
+          "market_cap": 285781622784.0
+        },
+        "PM": {
+          "rank": 35,
+          "company_name": "Philip Morris International",
+          "close": 180.94,
+          "rsi": 41.93,
+          "change_pct": 1.13,
+          "market_cap": 282023165952.0
+        },
+        "TXN": {
+          "rank": 36,
+          "company_name": "Texas Instruments",
+          "close": 299.9,
+          "rsi": 56.55,
+          "change_pct": 3.1,
+          "market_cap": 274039701504.0
+        },
+        "RTX": {
+          "rank": 37,
+          "company_name": "RTX Corporation",
+          "close": 201.7,
+          "rsi": 52.84,
+          "change_pct": 2.6,
+          "market_cap": 272182149120.0
+        },
+        "TMO": {
+          "rank": 38,
+          "company_name": "Thermo Fisher Scientific",
+          "close": 712.39,
+          "rsi": 57.29,
+          "change_pct": 0.05,
+          "market_cap": 263951810560.0
+        },
+        "CRWD": {
+          "rank": 39,
+          "company_name": "CrowdStrike",
+          "close": 255.14,
+          "rsi": 57.23,
+          "change_pct": 5.82,
+          "market_cap": 262946406400.0
+        },
+        "MS": {
+          "rank": 40,
+          "company_name": "Morgan Stanley",
+          "close": 168.21,
+          "rsi": 45.92,
+          "change_pct": 0.24,
+          "market_cap": 262919618560.0
+        },
+        "IBM": {
+          "rank": 41,
+          "company_name": "IBM",
+          "close": 276.58,
+          "rsi": 62.19,
+          "change_pct": 2.13,
+          "market_cap": 261401509888.0
+        },
+        "CAT": {
+          "rank": 42,
+          "company_name": "Caterpillar Inc.",
+          "close": 571.11,
+          "rsi": 48.91,
+          "change_pct": 0.26,
+          "market_cap": 261336596480.0
+        },
+        "AMAT": {
+          "rank": 43,
+          "company_name": "Applied Materials",
+          "close": 328.26,
+          "rsi": 48.72,
+          "change_pct": 0.52,
+          "market_cap": 258382495744.0
+        },
+        "AMGN": {
+          "rank": 44,
+          "company_name": "Amgen",
+          "close": 475.54,
+          "rsi": 55.68,
+          "change_pct": 0.76,
+          "market_cap": 257225048064.0
+        },
+        "NFLX": {
+          "rank": 45,
+          "company_name": "Netflix",
+          "close": 61.53,
+          "rsi": 52.41,
+          "change_pct": 1.74,
+          "market_cap": 252662235136.0
+        },
+        "LRCX": {
+          "rank": 46,
+          "company_name": "Lam Research",
+          "close": 197.18,
+          "rsi": 48.36,
+          "change_pct": -1.24,
+          "market_cap": 246311518208.0
+        },
+        "GS": {
+          "rank": 47,
+          "company_name": "Goldman Sachs",
+          "close": 822.92,
+          "rsi": 48.57,
+          "change_pct": 1.03,
+          "market_cap": 237358596096.0
+        },
+        "WFC": {
+          "rank": 48,
+          "company_name": "Wells Fargo",
+          "close": 78.4,
+          "rsi": 46.81,
+          "change_pct": 1.88,
+          "market_cap": 235345068032.0
+        },
+        "LIN": {
+          "rank": 49,
+          "company_name": "Linde plc",
+          "close": 494.15,
+          "rsi": 38.16,
+          "change_pct": 0.39,
+          "market_cap": 226856239104.0
+        },
+        "DELL": {
+          "rank": 50,
+          "company_name": "Dell Technologies",
+          "close": 354.25,
+          "rsi": 51.89,
+          "change_pct": 1.28,
+          "market_cap": 220886269952.0
+        },
+        "DIS": {
+          "rank": 51,
+          "company_name": "Walt Disney Company (The)",
+          "close": 129.12,
+          "rsi": 57.74,
+          "change_pct": 2.18,
+          "market_cap": 220540780544.0
+        },
+        "GEV": {
+          "rank": 52,
+          "company_name": "GE Vernova",
+          "close": 817.66,
+          "rsi": 56.21,
+          "change_pct": 1.55,
+          "market_cap": 216415846400.0
+        },
+        "VZ": {
+          "rank": 53,
+          "company_name": "Verizon",
+          "close": 50.11,
+          "rsi": 67.82,
+          "change_pct": 3.38,
+          "market_cap": 207685828608.0
+        },
+        "AXP": {
+          "rank": 54,
+          "company_name": "American Express",
+          "close": 302.22,
+          "rsi": 45.08,
+          "change_pct": 1.38,
+          "market_cap": 202654220288.0
+        },
+        "MCD": {
+          "rank": 55,
+          "company_name": "McDonald's",
+          "close": 282.6,
+          "rsi": 56.81,
+          "change_pct": 1.04,
+          "market_cap": 199454785536.0
+        },
+        "KLAC": {
+          "rank": 56,
+          "company_name": "KLA Corporation",
+          "close": 152.82,
+          "rsi": 54.41,
+          "change_pct": 1.0,
+          "market_cap": 199118733312.0
+        },
+        "GILD": {
+          "rank": 57,
+          "company_name": "Gilead Sciences",
+          "close": 156.56,
+          "rsi": 35.37,
+          "change_pct": 1.29,
+          "market_cap": 194187395072.0
+        },
+        "APH": {
+          "rank": 58,
+          "company_name": "Amphenol",
+          "close": 78.62,
+          "rsi": 53.06,
+          "change_pct": 1.58,
+          "market_cap": 194133327872.0
+        },
+        "PEP": {
+          "rank": 59,
+          "company_name": "PepsiCo",
+          "close": 139.37,
+          "rsi": 52.34,
+          "change_pct": 2.13,
+          "market_cap": 189925228544.0
+        },
+        "WELL": {
+          "rank": 60,
+          "company_name": "Welltower",
+          "close": 253.47,
+          "rsi": 58.87,
+          "change_pct": -0.39,
+          "market_cap": 185948094464.0
+        },
+        "C": {
+          "rank": 61,
+          "company_name": "Citigroup",
+          "close": 110.44,
+          "rsi": 42.72,
+          "change_pct": 2.0,
+          "market_cap": 182800793600.0
+        },
+        "ABT": {
+          "rank": 62,
+          "company_name": "Abbott Laboratories",
+          "close": 104.93,
+          "rsi": 49.6,
+          "change_pct": 1.2,
+          "market_cap": 181732638720.0
+        },
+        "QCOM": {
+          "rank": 63,
+          "company_name": "Qualcomm",
+          "close": 168.85,
+          "rsi": 53.95,
+          "change_pct": 0.5,
+          "market_cap": 180669513728.0
+        },
+        "ADI": {
+          "rank": 64,
+          "company_name": "Analog Devices",
+          "close": 367.15,
+          "rsi": 53.04,
+          "change_pct": 1.18,
+          "market_cap": 177214636032.0
+        },
+        "TMUS": {
+          "rank": 65,
+          "company_name": "T-Mobile US",
+          "close": 164.96,
+          "rsi": 52.91,
+          "change_pct": 5.42,
+          "market_cap": 174737604608.0
+        },
+        "NEE": {
+          "rank": 66,
+          "company_name": "NextEra Energy",
+          "close": 82.24,
+          "rsi": 45.58,
+          "change_pct": 1.12,
+          "market_cap": 172482445312.0
+        },
+        "BLK": {
+          "rank": 67,
+          "company_name": "BlackRock",
+          "close": 1106.31,
+          "rsi": 44.83,
+          "change_pct": 1.21,
+          "market_cap": 170840195072.0
+        },
+        "DE": {
+          "rank": 68,
+          "company_name": "Deere & Company",
+          "close": 622.73,
+          "rsi": 43.77,
+          "change_pct": 1.5,
+          "market_cap": 167897595904.0
+        },
+        "UNP": {
+          "rank": 69,
+          "company_name": "Union Pacific Corporation",
+          "close": 281.92,
+          "rsi": 40.05,
+          "change_pct": 1.13,
+          "market_cap": 167531085824.0
+        },
+        "DHR": {
+          "rank": 70,
+          "company_name": "Danaher Corporation",
+          "close": 233.17,
+          "rsi": 55.51,
+          "change_pct": -0.42,
+          "market_cap": 164042276864.0
+        },
+        "APP": {
+          "rank": 71,
+          "company_name": "AppLovin",
+          "close": 491.71,
+          "rsi": 72.25,
+          "change_pct": 9.25,
+          "market_cap": 162914369536.0
+        },
+        "SCHW": {
+          "rank": 72,
+          "company_name": "Charles Schwab Corporation",
+          "close": 92.78,
+          "rsi": 52.41,
+          "change_pct": 0.89,
+          "market_cap": 160138985472.0
+        },
+        "T": {
+          "rank": 73,
+          "company_name": "AT&T",
+          "close": 23.62,
+          "rsi": 64.4,
+          "change_pct": 3.78,
+          "market_cap": 159115509760.0
+        },
+        "MRVL": {
+          "rank": 74,
+          "company_name": "Marvell Technology",
+          "close": 175.2,
+          "rsi": 57.79,
+          "change_pct": -0.84,
+          "market_cap": 157676142592.0
+        },
+        "COP": {
+          "rank": 75,
+          "company_name": "ConocoPhillips",
+          "close": 129.81,
+          "rsi": 43.25,
+          "change_pct": 2.16,
+          "market_cap": 153478922240.0
+        },
+        "TJX": {
+          "rank": 76,
+          "company_name": "TJX Companies",
+          "close": 140.01,
+          "rsi": 53.22,
+          "change_pct": 0.87,
+          "market_cap": 153190973440.0
+        },
+        "PFE": {
+          "rank": 77,
+          "company_name": "Pfizer",
+          "close": 25.79,
+          "rsi": 30.29,
+          "change_pct": -0.85,
+          "market_cap": 146999230464.0
+        },
+        "ISRG": {
+          "rank": 78,
+          "company_name": "Intuitive Surgical",
+          "close": 417.49,
+          "rsi": 49.5,
+          "change_pct": 1.77,
+          "market_cap": 144720281600.0
+        },
+        "STX": {
+          "rank": 79,
+          "company_name": "Seagate Technology",
+          "close": 613.57,
+          "rsi": 57.48,
+          "change_pct": -2.73,
+          "market_cap": 140851806208.0
+        },
+        "BX": {
+          "rank": 80,
+          "company_name": "Blackstone Inc.",
+          "close": 113.67,
+          "rsi": 45.61,
+          "change_pct": 1.77,
+          "market_cap": 140311232512.0
+        },
+        "FTNT": {
+          "rank": 81,
+          "company_name": "Fortinet",
+          "close": 189.82,
+          "rsi": 68.29,
+          "change_pct": 5.76,
+          "market_cap": 139462606848.0
+        },
+        "LMT": {
+          "rank": 82,
+          "company_name": "Lockheed Martin",
+          "close": 601.16,
+          "rsi": 51.15,
+          "change_pct": 3.18,
+          "market_cap": 138870751232.0
+        },
+        "IBKR": {
+          "rank": 83,
+          "company_name": "Interactive Brokers",
+          "close": 81.37,
+          "rsi": 56.88,
+          "change_pct": 1.37,
+          "market_cap": 138641555456.0
+        },
+        "WDC": {
+          "rank": 84,
+          "company_name": "Western Digital",
+          "close": 365.1,
+          "rsi": 59.73,
+          "change_pct": -3.93,
+          "market_cap": 136665423872.0
+        },
+        "CB": {
+          "rank": 85,
+          "company_name": "Chubb Limited",
+          "close": 354.56,
+          "rsi": 39.52,
+          "change_pct": 0.49,
+          "market_cap": 135470014464.0
+        },
+        "SPGI": {
+          "rank": 86,
+          "company_name": "S&P Global",
+          "close": 461.33,
+          "rsi": 52.33,
+          "change_pct": 1.62,
+          "market_cap": 133739560960.0
+        },
+        "VRTX": {
+          "rank": 87,
+          "company_name": "Vertex Pharmaceuticals",
+          "close": 524.96,
+          "rsi": 47.13,
+          "change_pct": -0.64,
+          "market_cap": 133097144320.0
+        },
+        "ACN": {
+          "rank": 88,
+          "company_name": "Accenture",
+          "close": 222.15,
+          "rsi": 42.15,
+          "change_pct": 3.82,
+          "market_cap": 131021692928.0
+        },
+        "PGR": {
+          "rank": 89,
+          "company_name": "Progressive Corporation",
+          "close": 226.08,
+          "rsi": 47.53,
+          "change_pct": 0.12,
+          "market_cap": 130515976192.0
+        },
+        "ETN": {
+          "rank": 90,
+          "company_name": "Eaton Corporation",
+          "close": 335.34,
+          "rsi": 49.38,
+          "change_pct": 1.1,
+          "market_cap": 130279587840.0
+        },
+        "MO": {
+          "rank": 91,
+          "company_name": "Altria",
+          "close": 76.39,
+          "rsi": 50.81,
+          "change_pct": 0.83,
+          "market_cap": 127069945856.0
+        },
+        "CRM": {
+          "rank": 92,
+          "company_name": "Salesforce",
+          "close": 157.66,
+          "rsi": 23.85,
+          "change_pct": -0.99,
+          "market_cap": 125497360384.0
+        },
+        "PLD": {
+          "rank": 93,
+          "company_name": "Prologis",
+          "close": 128.86,
+          "rsi": 54.86,
+          "change_pct": -0.15,
+          "market_cap": 125286842368.0
+        },
+        "BA": {
+          "rank": 94,
+          "company_name": "Boeing",
+          "close": 156.34,
+          "rsi": 39.94,
+          "change_pct": 2.72,
+          "market_cap": 123891613696.0
+        },
+        "ADP": {
+          "rank": 95,
+          "company_name": "Automatic Data Processing",
+          "close": 311.02,
+          "rsi": 52.32,
+          "change_pct": 1.47,
+          "market_cap": 122778075136.0
+        },
+        "LOW": {
+          "rank": 96,
+          "company_name": "Lowe's",
+          "close": 218.2,
+          "rsi": 42.37,
+          "change_pct": 1.19,
+          "market_cap": 122420658176.0
+        },
+        "MCK": {
+          "rank": 97,
+          "company_name": "McKesson",
+          "close": 1058.97,
+          "rsi": 51.53,
+          "change_pct": 2.72,
+          "market_cap": 122265141248.0
+        },
+        "UBER": {
+          "rank": 98,
+          "company_name": "Uber",
+          "close": 59.83,
+          "rsi": 35.17,
+          "change_pct": 1.53,
+          "market_cap": 122166771712.0
+        },
+        "SBUX": {
+          "rank": 99,
+          "company_name": "Starbucks",
+          "close": 104.88,
+          "rsi": 48.59,
+          "change_pct": 2.04,
+          "market_cap": 119573684224.0
+        },
+        "PH": {
+          "rank": 100,
+          "company_name": "Parker Hannifin",
+          "close": 939.69,
+          "rsi": 51.75,
+          "change_pct": 1.18,
+          "market_cap": 118491897856.0
+        }
+      }
     }
   }
 }
