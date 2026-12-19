@@ -2,9 +2,9 @@ name: Daily S&P 500 Top 100 Wilder RSI(14) Screener
 
 on:
   schedule:
-    # 매주 화~토 오전 7시 7분 KST (월~금 UTC 22:07)
-    # 서머타임 적용(05:00 마감)·미적용(06:00 마감) 모두 종가 확정 후 실행 + 00:00 UTC 혼잡 회피
-    - cron: "7 22 * * 1-5"
+    # 매주 화~토 오후 2시 7분 KST (화~토 UTC 05:07 = 미국 동부 00:07 EST / 서머타임 01:07 EDT)
+    # Yahoo Finance 일봉(1d)이 자정(ET) 이후 확정 반영된 시점에 실행
+    - cron: "7 5 * * 2-6"
   workflow_dispatch:
     inputs:
       target_date:
