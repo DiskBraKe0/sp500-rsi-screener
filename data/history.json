@@ -8726,6 +8726,934 @@
       "overbought": [],
       "oversold": [],
       "universe_snapshot": {}
+    },
+    "2026-12-23": {
+      "trade_date": "2026-12-23",
+      "is_holiday": false,
+      "generated_at_kst": "2026-12-24T21:21:30+09:00",
+      "constituent_source": "Wikipedia",
+      "total_sp500_companies": 500,
+      "verified_count": 100,
+      "unverified_count": 0,
+      "unverified_tickers": [],
+      "overbought": [
+        {
+          "rank": 19,
+          "ticker": "CSCO",
+          "company_name": "Cisco",
+          "sector": "Information Technology",
+          "all_tickers": [
+            "CSCO"
+          ],
+          "is_multi_class": false,
+          "market_cap": 516815519744.0,
+          "close": 131.09,
+          "prev_close": 130.62,
+          "change_pct": 0.36,
+          "rsi": 74.89,
+          "trading_days_used": 128
+        },
+        {
+          "rank": 72,
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "sector": "Communication Services",
+          "all_tickers": [
+            "APP"
+          ],
+          "is_multi_class": false,
+          "market_cap": 164498096128.0,
+          "close": 496.49,
+          "prev_close": 497.6,
+          "change_pct": -0.22,
+          "rsi": 72.63,
+          "trading_days_used": 128
+        },
+        {
+          "rank": 79,
+          "ticker": "FTNT",
+          "company_name": "Fortinet",
+          "sector": "Information Technology",
+          "all_tickers": [
+            "FTNT"
+          ],
+          "is_multi_class": false,
+          "market_cap": 146508480512.0,
+          "close": 199.41,
+          "prev_close": 196.73,
+          "change_pct": 1.36,
+          "rsi": 71.96,
+          "trading_days_used": 128
+        },
+        {
+          "rank": 23,
+          "ticker": "PANW",
+          "company_name": "Palo Alto Networks",
+          "sector": "Information Technology",
+          "all_tickers": [
+            "PANW"
+          ],
+          "is_multi_class": false,
+          "market_cap": 407708598272.0,
+          "close": 496.6,
+          "prev_close": 492.88,
+          "change_pct": 0.75,
+          "rsi": 71.43,
+          "trading_days_used": 128
+        },
+        {
+          "rank": 53,
+          "ticker": "VZ",
+          "company_name": "Verizon",
+          "sector": "Communication Services",
+          "all_tickers": [
+            "VZ"
+          ],
+          "is_multi_class": false,
+          "market_cap": 210794266624.0,
+          "close": 50.86,
+          "prev_close": 50.41,
+          "change_pct": 0.89,
+          "rsi": 71.23,
+          "trading_days_used": 128
+        },
+        {
+          "rank": 58,
+          "ticker": "WELL",
+          "company_name": "Welltower",
+          "sector": "Real Estate",
+          "all_tickers": [
+            "WELL"
+          ],
+          "is_multi_class": false,
+          "market_cap": 192799997952.0,
+          "close": 262.81,
+          "prev_close": 258.65,
+          "change_pct": 1.61,
+          "rsi": 70.06,
+          "trading_days_used": 128
+        }
+      ],
+      "oversold": [
+        {
+          "rank": 97,
+          "ticker": "CRM",
+          "company_name": "Salesforce",
+          "sector": "Information Technology",
+          "all_tickers": [
+            "CRM"
+          ],
+          "is_multi_class": false,
+          "market_cap": 122424803328.0,
+          "close": 153.8,
+          "prev_close": 154.69,
+          "change_pct": -0.58,
+          "rsi": 22.05,
+          "trading_days_used": 128
+        }
+      ],
+      "universe_snapshot": {
+        "AAPL": {
+          "rank": 1,
+          "company_name": "Apple Inc.",
+          "close": 342.43,
+          "rsi": 49.85,
+          "change_pct": 0.26,
+          "market_cap": 4976254910464.0
+        },
+        "GOOGL": {
+          "rank": 2,
+          "company_name": "Alphabet Inc.",
+          "close": 289.42,
+          "rsi": 53.63,
+          "change_pct": -0.17,
+          "market_cap": 3558129532928.0
+        },
+        "MSFT": {
+          "rank": 3,
+          "company_name": "Microsoft",
+          "close": 460.21,
+          "rsi": 46.69,
+          "change_pct": 0.28,
+          "market_cap": 3417608814592.0
+        },
+        "NVDA": {
+          "rank": 4,
+          "company_name": "Nvidia",
+          "close": 140.81,
+          "rsi": 46.68,
+          "change_pct": 4.36,
+          "market_cap": 3379439861760.0
+        },
+        "AMZN": {
+          "rank": 5,
+          "company_name": "Amazon",
+          "close": 273.24,
+          "rsi": 63.03,
+          "change_pct": 0.15,
+          "market_cap": 2954581770240.0
+        },
+        "AVGO": {
+          "rank": 6,
+          "company_name": "Broadcom",
+          "close": 399.65,
+          "rsi": 66.91,
+          "change_pct": 2.75,
+          "market_cap": 1911916199936.0
+        },
+        "META": {
+          "rank": 7,
+          "company_name": "Meta Platforms",
+          "close": 730.22,
+          "rsi": 67.46,
+          "change_pct": -0.25,
+          "market_cap": 1866618372096.0
+        },
+        "TSLA": {
+          "rank": 8,
+          "company_name": "Tesla, Inc.",
+          "close": 394.02,
+          "rsi": 55.52,
+          "change_pct": 0.47,
+          "market_cap": 1557465661440.0
+        },
+        "BRK-B": {
+          "rank": 9,
+          "company_name": "Berkshire Hathaway",
+          "close": 585.42,
+          "rsi": 62.7,
+          "change_pct": 0.21,
+          "market_cap": 1243736047616.0
+        },
+        "LLY": {
+          "rank": 10,
+          "company_name": "Lilly (Eli)",
+          "close": 1329.23,
+          "rsi": 42.34,
+          "change_pct": 0.57,
+          "market_cap": 1184004964352.0
+        },
+        "WMT": {
+          "rank": 11,
+          "company_name": "Walmart",
+          "close": 123.35,
+          "rsi": 48.0,
+          "change_pct": 0.33,
+          "market_cap": 976743301120.0
+        },
+        "MU": {
+          "rank": 12,
+          "company_name": "Micron Technology",
+          "close": 771.03,
+          "rsi": 51.11,
+          "change_pct": -0.37,
+          "market_cap": 871769047040.0
+        },
+        "V": {
+          "rank": 13,
+          "company_name": "Visa Inc.",
+          "close": 440.76,
+          "rsi": 62.76,
+          "change_pct": 0.46,
+          "market_cap": 821708521472.0
+        },
+        "JPM": {
+          "rank": 14,
+          "company_name": "JPMorgan Chase",
+          "close": 308.99,
+          "rsi": 45.9,
+          "change_pct": 0.48,
+          "market_cap": 820556791808.0
+        },
+        "AMD": {
+          "rank": 15,
+          "company_name": "Advanced Micro Devices",
+          "close": 487.62,
+          "rsi": 53.11,
+          "change_pct": 2.52,
+          "market_cap": 807043072000.0
+        },
+        "XOM": {
+          "rank": 16,
+          "company_name": "ExxonMobil",
+          "close": 159.18,
+          "rsi": 50.33,
+          "change_pct": 0.32,
+          "market_cap": 649330622464.0
+        },
+        "JNJ": {
+          "rank": 17,
+          "company_name": "Johnson & Johnson",
+          "close": 256.17,
+          "rsi": 39.71,
+          "change_pct": 0.69,
+          "market_cap": 616680718336.0
+        },
+        "MA": {
+          "rank": 18,
+          "company_name": "Mastercard",
+          "close": 673.37,
+          "rsi": 60.34,
+          "change_pct": 0.52,
+          "market_cap": 586623877120.0
+        },
+        "CSCO": {
+          "rank": 19,
+          "company_name": "Cisco",
+          "close": 131.09,
+          "rsi": 74.89,
+          "change_pct": 0.36,
+          "market_cap": 516815519744.0
+        },
+        "ABBV": {
+          "rank": 20,
+          "company_name": "AbbVie",
+          "close": 290.74,
+          "rsi": 54.36,
+          "change_pct": 0.89,
+          "market_cap": 513916731392.0
+        },
+        "PLTR": {
+          "rank": 21,
+          "company_name": "Palantir Technologies",
+          "close": 207.83,
+          "rsi": 68.57,
+          "change_pct": 1.01,
+          "market_cap": 500765884416.0
+        },
+        "COST": {
+          "rank": 22,
+          "company_name": "Costco",
+          "close": 1046.57,
+          "rsi": 47.53,
+          "change_pct": -0.11,
+          "market_cap": 464439738368.0
+        },
+        "PANW": {
+          "rank": 23,
+          "company_name": "Palo Alto Networks",
+          "close": 496.6,
+          "rsi": 71.43,
+          "change_pct": 0.75,
+          "market_cap": 407708598272.0
+        },
+        "CVX": {
+          "rank": 24,
+          "company_name": "Chevron Corporation",
+          "close": 208.5,
+          "rsi": 51.77,
+          "change_pct": 0.1,
+          "market_cap": 406836379648.0
+        },
+        "PG": {
+          "rank": 25,
+          "company_name": "Procter & Gamble",
+          "close": 175.13,
+          "rsi": 60.08,
+          "change_pct": 0.68,
+          "market_cap": 405913370624.0
+        },
+        "KO": {
+          "rank": 26,
+          "company_name": "Coca-Cola Company (The)",
+          "close": 93.59,
+          "rsi": 44.85,
+          "change_pct": 0.33,
+          "market_cap": 402615009280.0
+        },
+        "ORCL": {
+          "rank": 27,
+          "company_name": "Oracle Corporation",
+          "close": 117.82,
+          "rsi": 56.1,
+          "change_pct": -0.2,
+          "market_cap": 369889640448.0
+        },
+        "GE": {
+          "rank": 28,
+          "company_name": "GE Aerospace",
+          "close": 356.07,
+          "rsi": 61.94,
+          "change_pct": 2.35,
+          "market_cap": 367945646080.0
+        },
+        "MRK": {
+          "rank": 29,
+          "company_name": "Merck & Co.",
+          "close": 137.88,
+          "rsi": 45.59,
+          "change_pct": 1.24,
+          "market_cap": 339908100096.0
+        },
+        "HD": {
+          "rank": 30,
+          "company_name": "Home Depot (The)",
+          "close": 331.41,
+          "rsi": 41.8,
+          "change_pct": 0.29,
+          "market_cap": 330698194944.0
+        },
+        "BAC": {
+          "rank": 31,
+          "company_name": "Bank of America",
+          "close": 46.89,
+          "rsi": 46.91,
+          "change_pct": 0.77,
+          "market_cap": 323550806016.0
+        },
+        "UNH": {
+          "rank": 32,
+          "company_name": "UnitedHealth Group",
+          "close": 346.31,
+          "rsi": 42.41,
+          "change_pct": 0.64,
+          "market_cap": 310301589504.0
+        },
+        "INTC": {
+          "rank": 33,
+          "company_name": "Intel",
+          "close": 58.0,
+          "rsi": 47.8,
+          "change_pct": 1.99,
+          "market_cap": 308269973504.0
+        },
+        "ANET": {
+          "rank": 34,
+          "company_name": "Arista Networks",
+          "close": 231.83,
+          "rsi": 68.45,
+          "change_pct": 2.44,
+          "market_cap": 292894572544.0
+        },
+        "PM": {
+          "rank": 35,
+          "company_name": "Philip Morris International",
+          "close": 183.87,
+          "rsi": 47.2,
+          "change_pct": 0.77,
+          "market_cap": 286590009344.0
+        },
+        "RTX": {
+          "rank": 36,
+          "company_name": "RTX Corporation",
+          "close": 209.39,
+          "rsi": 62.88,
+          "change_pct": 1.23,
+          "market_cap": 282559348736.0
+        },
+        "TXN": {
+          "rank": 37,
+          "company_name": "Texas Instruments",
+          "close": 293.7,
+          "rsi": 53.83,
+          "change_pct": 0.63,
+          "market_cap": 268374343680.0
+        },
+        "CAT": {
+          "rank": 38,
+          "company_name": "Caterpillar Inc.",
+          "close": 586.4,
+          "rsi": 53.08,
+          "change_pct": 2.1,
+          "market_cap": 268333236224.0
+        },
+        "TMO": {
+          "rank": 39,
+          "company_name": "Thermo Fisher Scientific",
+          "close": 719.78,
+          "rsi": 58.92,
+          "change_pct": 0.24,
+          "market_cap": 266689921024.0
+        },
+        "NFLX": {
+          "rank": 40,
+          "company_name": "Netflix",
+          "close": 64.75,
+          "rsi": 62.03,
+          "change_pct": 2.45,
+          "market_cap": 265884614656.0
+        },
+        "CRWD": {
+          "rank": 41,
+          "company_name": "CrowdStrike",
+          "close": 257.07,
+          "rsi": 57.69,
+          "change_pct": 1.42,
+          "market_cap": 264935456768.0
+        },
+        "IBM": {
+          "rank": 42,
+          "company_name": "IBM",
+          "close": 280.08,
+          "rsi": 63.41,
+          "change_pct": -0.24,
+          "market_cap": 264709423104.0
+        },
+        "MS": {
+          "rank": 43,
+          "company_name": "Morgan Stanley",
+          "close": 167.72,
+          "rsi": 45.46,
+          "change_pct": 0.26,
+          "market_cap": 262153715712.0
+        },
+        "AMGN": {
+          "rank": 44,
+          "company_name": "Amgen",
+          "close": 473.88,
+          "rsi": 54.17,
+          "change_pct": 1.48,
+          "market_cap": 256327139328.0
+        },
+        "WFC": {
+          "rank": 45,
+          "company_name": "Wells Fargo",
+          "close": 79.41,
+          "rsi": 50.79,
+          "change_pct": 1.42,
+          "market_cap": 238376943616.0
+        },
+        "AMAT": {
+          "rank": 46,
+          "company_name": "Applied Materials",
+          "close": 302.12,
+          "rsi": 42.7,
+          "change_pct": 0.72,
+          "market_cap": 237806977024.0
+        },
+        "GS": {
+          "rank": 47,
+          "company_name": "Goldman Sachs",
+          "close": 815.61,
+          "rsi": 46.91,
+          "change_pct": 0.51,
+          "market_cap": 235250139136.0
+        },
+        "LIN": {
+          "rank": 48,
+          "company_name": "Linde plc",
+          "close": 504.7,
+          "rsi": 47.44,
+          "change_pct": 0.43,
+          "market_cap": 231699595264.0
+        },
+        "DIS": {
+          "rank": 49,
+          "company_name": "Walt Disney Company (The)",
+          "close": 134.94,
+          "rsi": 68.07,
+          "change_pct": 2.11,
+          "market_cap": 230481526784.0
+        },
+        "LRCX": {
+          "rank": 50,
+          "company_name": "Lam Research",
+          "close": 181.28,
+          "rsi": 42.48,
+          "change_pct": 0.67,
+          "market_cap": 226449702912.0
+        },
+        "DELL": {
+          "rank": 51,
+          "company_name": "Dell Technologies",
+          "close": 360.77,
+          "rsi": 53.3,
+          "change_pct": 3.46,
+          "market_cap": 224951697408.0
+        },
+        "GEV": {
+          "rank": 52,
+          "company_name": "GE Vernova",
+          "close": 814.77,
+          "rsi": 55.22,
+          "change_pct": 1.95,
+          "market_cap": 215650942976.0
+        },
+        "VZ": {
+          "rank": 53,
+          "company_name": "Verizon",
+          "close": 50.86,
+          "rsi": 71.23,
+          "change_pct": 0.89,
+          "market_cap": 210794266624.0
+        },
+        "AXP": {
+          "rank": 54,
+          "company_name": "American Express",
+          "close": 302.54,
+          "rsi": 46.22,
+          "change_pct": 0.75,
+          "market_cap": 202868801536.0
+        },
+        "MCD": {
+          "rank": 55,
+          "company_name": "McDonald's",
+          "close": 284.84,
+          "rsi": 59.21,
+          "change_pct": 0.33,
+          "market_cap": 201035726848.0
+        },
+        "GILD": {
+          "rank": 56,
+          "company_name": "Gilead Sciences",
+          "close": 161.97,
+          "rsi": 46.23,
+          "change_pct": 0.28,
+          "market_cap": 200897642496.0
+        },
+        "APH": {
+          "rank": 57,
+          "company_name": "Amphenol",
+          "close": 78.31,
+          "rsi": 52.31,
+          "change_pct": 1.05,
+          "market_cap": 193367851008.0
+        },
+        "WELL": {
+          "rank": 58,
+          "company_name": "Welltower",
+          "close": 262.81,
+          "rsi": 70.06,
+          "change_pct": 1.61,
+          "market_cap": 192799997952.0
+        },
+        "PEP": {
+          "rank": 59,
+          "company_name": "PepsiCo",
+          "close": 139.7,
+          "rsi": 52.96,
+          "change_pct": 0.35,
+          "market_cap": 190374936576.0
+        },
+        "ABT": {
+          "rank": 60,
+          "company_name": "Abbott Laboratories",
+          "close": 106.77,
+          "rsi": 54.48,
+          "change_pct": 0.75,
+          "market_cap": 184919408640.0
+        },
+        "C": {
+          "rank": 61,
+          "company_name": "Citigroup",
+          "close": 111.48,
+          "rsi": 45.61,
+          "change_pct": 0.95,
+          "market_cap": 184522194944.0
+        },
+        "KLAC": {
+          "rank": 62,
+          "company_name": "KLA Corporation",
+          "close": 140.57,
+          "rsi": 47.12,
+          "change_pct": 1.57,
+          "market_cap": 183157440512.0
+        },
+        "TMUS": {
+          "rank": 63,
+          "company_name": "T-Mobile US",
+          "close": 169.48,
+          "rsi": 58.44,
+          "change_pct": 0.25,
+          "market_cap": 179525517312.0
+        },
+        "QCOM": {
+          "rank": 64,
+          "company_name": "Qualcomm",
+          "close": 164.19,
+          "rsi": 50.72,
+          "change_pct": 1.48,
+          "market_cap": 175683305472.0
+        },
+        "NEE": {
+          "rank": 65,
+          "company_name": "NextEra Energy",
+          "close": 83.53,
+          "rsi": 51.39,
+          "change_pct": 0.59,
+          "market_cap": 175187984384.0
+        },
+        "ADI": {
+          "rank": 66,
+          "company_name": "Analog Devices",
+          "close": 362.62,
+          "rsi": 51.56,
+          "change_pct": 1.69,
+          "market_cap": 175028125696.0
+        },
+        "BLK": {
+          "rank": 67,
+          "company_name": "BlackRock",
+          "close": 1129.72,
+          "rsi": 51.28,
+          "change_pct": 1.0,
+          "market_cap": 174455226368.0
+        },
+        "DE": {
+          "rank": 68,
+          "company_name": "Deere & Company",
+          "close": 638.08,
+          "rsi": 49.69,
+          "change_pct": 1.16,
+          "market_cap": 172036194304.0
+        },
+        "UNP": {
+          "rank": 69,
+          "company_name": "Union Pacific Corporation",
+          "close": 288.9,
+          "rsi": 49.15,
+          "change_pct": 1.45,
+          "market_cap": 171678941184.0
+        },
+        "DHR": {
+          "rank": 70,
+          "company_name": "Danaher Corporation",
+          "close": 236.64,
+          "rsi": 58.02,
+          "change_pct": -0.33,
+          "market_cap": 166483525632.0
+        },
+        "SCHW": {
+          "rank": 71,
+          "company_name": "Charles Schwab Corporation",
+          "close": 95.33,
+          "rsi": 59.37,
+          "change_pct": 0.61,
+          "market_cap": 164540317696.0
+        },
+        "APP": {
+          "rank": 72,
+          "company_name": "AppLovin",
+          "close": 496.49,
+          "rsi": 72.63,
+          "change_pct": -0.22,
+          "market_cap": 164498096128.0
+        },
+        "T": {
+          "rank": 73,
+          "company_name": "AT&T",
+          "close": 24.18,
+          "rsi": 69.49,
+          "change_pct": 0.96,
+          "market_cap": 162887925760.0
+        },
+        "COP": {
+          "rank": 74,
+          "company_name": "ConocoPhillips",
+          "close": 135.37,
+          "rsi": 52.99,
+          "change_pct": 0.1,
+          "market_cap": 160052690944.0
+        },
+        "TJX": {
+          "rank": 75,
+          "company_name": "TJX Companies",
+          "close": 138.94,
+          "rsi": 51.52,
+          "change_pct": 1.04,
+          "market_cap": 152020238336.0
+        },
+        "ISRG": {
+          "rank": 76,
+          "company_name": "Intuitive Surgical",
+          "close": 436.0,
+          "rsi": 57.92,
+          "change_pct": 0.99,
+          "market_cap": 151136665600.0
+        },
+        "PFE": {
+          "rank": 77,
+          "company_name": "Pfizer",
+          "close": 26.45,
+          "rsi": 38.46,
+          "change_pct": 0.69,
+          "market_cap": 150761144320.0
+        },
+        "MRVL": {
+          "rank": 78,
+          "company_name": "Marvell Technology",
+          "close": 164.58,
+          "rsi": 51.68,
+          "change_pct": 1.89,
+          "market_cap": 148004945920.0
+        },
+        "FTNT": {
+          "rank": 79,
+          "company_name": "Fortinet",
+          "close": 199.41,
+          "rsi": 71.96,
+          "change_pct": 1.36,
+          "market_cap": 146508480512.0
+        },
+        "LMT": {
+          "rank": 80,
+          "company_name": "Lockheed Martin",
+          "close": 620.56,
+          "rsi": 58.23,
+          "change_pct": 0.95,
+          "market_cap": 143352233984.0
+        },
+        "BX": {
+          "rank": 81,
+          "company_name": "Blackstone Inc.",
+          "close": 113.54,
+          "rsi": 45.65,
+          "change_pct": -0.63,
+          "market_cap": 140150767616.0
+        },
+        "IBKR": {
+          "rank": 82,
+          "company_name": "Interactive Brokers",
+          "close": 82.13,
+          "rsi": 57.43,
+          "change_pct": 0.16,
+          "market_cap": 139936464896.0
+        },
+        "STX": {
+          "rank": 83,
+          "company_name": "Seagate Technology",
+          "close": 606.11,
+          "rsi": 55.89,
+          "change_pct": 2.91,
+          "market_cap": 139139284992.0
+        },
+        "CB": {
+          "rank": 84,
+          "company_name": "Chubb Limited",
+          "close": 360.47,
+          "rsi": 46.75,
+          "change_pct": 0.38,
+          "market_cap": 137728098304.0
+        },
+        "SPGI": {
+          "rank": 85,
+          "company_name": "S&P Global",
+          "close": 468.76,
+          "rsi": 56.43,
+          "change_pct": 0.43,
+          "market_cap": 135893524480.0
+        },
+        "WDC": {
+          "rank": 86,
+          "company_name": "Western Digital",
+          "close": 362.62,
+          "rsi": 58.14,
+          "change_pct": 3.16,
+          "market_cap": 135737098240.0
+        },
+        "VRTX": {
+          "rank": 87,
+          "company_name": "Vertex Pharmaceuticals",
+          "close": 522.31,
+          "rsi": 46.49,
+          "change_pct": 0.94,
+          "market_cap": 132425261056.0
+        },
+        "ACN": {
+          "rank": 88,
+          "company_name": "Accenture",
+          "close": 223.89,
+          "rsi": 44.12,
+          "change_pct": 0.06,
+          "market_cap": 132047929344.0
+        },
+        "PGR": {
+          "rank": 89,
+          "company_name": "Progressive Corporation",
+          "close": 227.47,
+          "rsi": 50.15,
+          "change_pct": 0.02,
+          "market_cap": 131318423552.0
+        },
+        "ETN": {
+          "rank": 90,
+          "company_name": "Eaton Corporation",
+          "close": 335.89,
+          "rsi": 49.83,
+          "change_pct": 1.96,
+          "market_cap": 130493267968.0
+        },
+        "PLD": {
+          "rank": 91,
+          "company_name": "Prologis",
+          "close": 131.7,
+          "rsi": 62.66,
+          "change_pct": 1.46,
+          "market_cap": 128048087040.0
+        },
+        "MO": {
+          "rank": 92,
+          "company_name": "Altria",
+          "close": 76.83,
+          "rsi": 52.62,
+          "change_pct": 0.56,
+          "market_cap": 127801860096.0
+        },
+        "BA": {
+          "rank": 93,
+          "company_name": "Boeing",
+          "close": 161.19,
+          "rsi": 47.13,
+          "change_pct": 0.11,
+          "market_cap": 127735005184.0
+        },
+        "MCK": {
+          "rank": 94,
+          "company_name": "McKesson",
+          "close": 1086.48,
+          "rsi": 59.32,
+          "change_pct": 0.58,
+          "market_cap": 125441351680.0
+        },
+        "UBER": {
+          "rank": 95,
+          "company_name": "Uber",
+          "close": 61.22,
+          "rsi": 42.31,
+          "change_pct": 0.49,
+          "market_cap": 125005004800.0
+        },
+        "ADP": {
+          "rank": 96,
+          "company_name": "Automatic Data Processing",
+          "close": 312.5,
+          "rsi": 53.64,
+          "change_pct": 0.04,
+          "market_cap": 123362320384.0
+        },
+        "CRM": {
+          "rank": 97,
+          "company_name": "Salesforce",
+          "close": 153.8,
+          "rsi": 22.05,
+          "change_pct": -0.58,
+          "market_cap": 122424803328.0
+        },
+        "LOW": {
+          "rank": 98,
+          "company_name": "Lowe's",
+          "close": 218.14,
+          "rsi": 43.55,
+          "change_pct": 0.69,
+          "market_cap": 122386997248.0
+        },
+        "PH": {
+          "rank": 99,
+          "company_name": "Parker Hannifin",
+          "close": 954.22,
+          "rsi": 55.35,
+          "change_pct": 1.29,
+          "market_cap": 120324079616.0
+        },
+        "SBUX": {
+          "rank": 100,
+          "company_name": "Starbucks",
+          "close": 105.4,
+          "rsi": 50.37,
+          "change_pct": 0.65,
+          "market_cap": 120166539264.0
+        }
+      }
     }
   }
 }
