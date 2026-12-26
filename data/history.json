@@ -10598,6 +10598,12 @@
           "market_cap": 120510701568.0
         }
       }
+    },
+    "2026-12-25": {
+      "trade_date": "2026-12-25",
+      "is_holiday": true,
+      "holiday_reason": "크리스마스 (Christmas Day)",
+      "generated_at_kst": "2026-12-26T20:37:14+09:00"
     }
   }
 }
